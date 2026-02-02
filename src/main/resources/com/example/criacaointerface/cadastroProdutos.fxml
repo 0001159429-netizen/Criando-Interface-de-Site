@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.effect.ColorAdjust?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="618.0" prefWidth="983.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <ImageView fitHeight="73.0" fitWidth="989.0" layoutX="-6.0">
+            <image>
+                <Image url="@../../../../../../../1000236481.jpg" />
+            </image>
+        </ImageView>
+        <Text fill="WHITE" layoutX="44.0" layoutY="49.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Cadastro de Produtos">
+            <font>
+                <Font name="Malgun Gothic Semilight" size="36.0" />
+            </font>
+        </Text>
+        <Label layoutX="459.0" layoutY="525.0" text="Preciso de ajuda!" textFill="#0040a1" />
+        <Label layoutX="116.0" layoutY="203.0" text="Nome">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label layoutX="116.0" layoutY="251.0" text="ID">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label layoutX="115.0" layoutY="396.0" text="Preço Fabricação">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label layoutX="115.0" layoutY="350.0" text="Preço Venda">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Button layoutX="442.0" layoutY="471.0" mnemonicParsing="false" prefHeight="32.0" prefWidth="133.0" text="Cadastrar Produto" />
+        <PasswordField layoutX="228.0" layoutY="201.0" prefHeight="25.0" prefWidth="230.0" />
+        <PasswordField layoutX="228.0" layoutY="249.0" prefHeight="25.0" prefWidth="230.0" />
+        <PasswordField layoutX="228.0" layoutY="297.0" prefHeight="25.0" prefWidth="230.0" />
+        <PasswordField layoutX="228.0" layoutY="394.0" prefHeight="25.0" prefWidth="230.0" />
+        <Label layoutX="915.0" layoutY="587.0" text="Sair -&gt;" textFill="#0040a1">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Label>
+        <Label layoutX="116.0" layoutY="297.0" prefHeight="25.0" prefWidth="55.0" text="Status">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <DatePicker layoutX="643.0" layoutY="251.0" />
+      <Rectangle arcHeight="20.0" arcWidth="5.0" fill="#0e2247" height="52.0" layoutX="125.0" layoutY="101.0" stroke="BLACK" strokeType="INSIDE" width="743.0" />
+      <Label layoutX="262.0" layoutY="118.0" text="Nome do Produto:" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="571.0" layoutY="118.0" text="ID:" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="528.0" layoutY="254.0" text="Data Cadastro">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="528.0" layoutY="311.0" text="Data Atualização">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="526.0" layoutY="370.0" text="Data Remoção">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <PasswordField layoutX="228.0" layoutY="348.0" prefHeight="25.0" prefWidth="230.0" />
+      <DatePicker layoutX="643.0" layoutY="368.0" />
+      <DatePicker layoutX="643.0" layoutY="309.0" />
+      <Button layoutX="620.0" layoutY="471.0" mnemonicParsing="false" prefHeight="32.0" prefWidth="133.0" text="Atualizar" />
+      <Button layoutX="262.0" layoutY="471.0" mnemonicParsing="false" prefHeight="32.0" prefWidth="133.0" text="Voltar" />
+      <ImageView fitHeight="32.0" fitWidth="38.0" layoutX="148.0" layoutY="112.0">
+         <image>
+            <Image url="@../../../../../../../1000236540.png" />
+         </image>
+         <effect>
+            <ColorAdjust brightness="1.0" />
+         </effect>
+      </ImageView>
+      <ComboBox layoutX="596.0" layoutY="116.0" prefWidth="150.0" />
+      <ComboBox layoutX="384.0" layoutY="117.0" prefWidth="150.0" />
+      <Label layoutX="517.0" layoutY="203.0" text="Quantidade Estoque">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Spinner layoutX="655.0" layoutY="201.0" prefHeight="25.0" prefWidth="158.0" />
+    </children>
+</Pane>
